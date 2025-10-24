@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - SmartFusion | Our Latest Projects</title>
+    <meta name="description" content="View SmartFusion's portfolio of web design, development, and BPO projects. See our latest work and success stories.">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="image/logo_page-0003.jpg" alt="SmartFusion Logo" class="logo-img">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Services
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                            <li><a class="dropdown-item" href="web-designing.html">Web Designing</a></li>
+                            <li><a class="dropdown-item" href="website-redesign.html">Website Redesign</a></li>
+                            <li><a class="dropdown-item" href="seo-services.html">SEO Services</a></li>
+                            <li><a class="dropdown-item" href="web-development.html">Web Development</a></li>
+                            <li><a class="dropdown-item" href="ecommerce.html">E-Commerce</a></li>
+                            <li><a class="dropdown-item" href="windows-application.html">Windows Application</a></li>
+                            <li><a class="dropdown-item" href="testing.html">Testing</a></li>
+                            <li><a class="dropdown-item" href="bpo-services.html">BPO Services</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="training.html">Training</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="testimonials.html">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="page-title">Our Portfolio</h1>
+                    <p class="page-subtitle">See our latest projects and success stories</p>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center">
+                            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Portfolio</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <div class="filter-buttons">
+                        <button class="btn btn-outline-primary active" data-filter="all">All Projects</button>
+                        <button class="btn btn-outline-primary" data-filter="web-design">Web Design</button>
+                        <button class="btn btn-outline-primary" data-filter="web-development">Web Development</button>
+                        <button class="btn btn-outline-primary" data-filter="ecommerce">E-Commerce</button>
+                        <button class="btn btn-outline-primary" data-filter="mobile-app">Mobile App</button>
+                        <button class="btn btn-outline-primary" data-filter="bpo">BPO Services</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid py-5">
+        <div class="container">
+            <div class="row g-4" id="portfolioContainer">
+                <!-- Web Design Projects -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web-design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-building"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Corporate Website</h5>
+                            <p>Modern corporate website design for TechCorp</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web-design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal2">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Educational Portal</h5>
+                            <p>Online learning platform for EduTech Institute</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development Projects -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web-development">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-hotel"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Hotel Booking System</h5>
+                            <p>Complete hotel management and booking platform</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="web-development">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-briefcase"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal4">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Job Portal</h5>
+                            <p>Professional job search and recruitment platform</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Angular</span>
+                                <span class="tag">Express.js</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- E-Commerce Projects -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-shopping-bag"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal5">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>E-Commerce Store</h5>
+                            <p>Complete online shopping platform with payment integration</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">WooCommerce</span>
+                                <span class="tag">WordPress</span>
+                                <span class="tag">PayPal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="ecommerce">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-tshirt"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal6">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Fashion Store</h5>
+                            <p>Modern fashion e-commerce website with inventory management</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Magento</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile App Projects -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="mobile-app">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-mobile-alt"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal7">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Food Delivery App</h5>
+                            <p>Cross-platform mobile app for food delivery service</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">React Native</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">Stripe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="mobile-app">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-taxi"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal8">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Taxi Booking App</h5>
+                            <p>Real-time taxi booking application with GPS tracking</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Google Maps</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BPO Projects -->
+                <div class="col-lg-4 col-md-6 portfolio-item" data-category="bpo">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-headset"></i>
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-actions">
+                                    <a href="#" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#projectModal9">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <a href="#" class="btn btn-light">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-content">
+                            <h5>Customer Support System</h5>
+                            <p>24/7 customer support solution with ticketing system</p>
+                            <div class="portfolio-tags">
+                                <span class="tag">Helpdesk</span>
+                                <span class="tag">CRM</span>
+                                <span class="tag">Live Chat</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modals -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="projectModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Corporate Website - TechCorp</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="project-image">
+                                <i class="fas fa-building"></i>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Project Details</h6>
+                            <p>A modern, responsive corporate website designed for TechCorp, featuring clean design, fast loading times, and mobile optimization.</p>
+                            <h6>Technologies Used</h6>
+                            <ul>
+                                <li>HTML5 & CSS3</li>
+                                <li>JavaScript & jQuery</li>
+                                <li>Bootstrap Framework</li>
+                                <li>PHP Backend</li>
+                            </ul>
+                            <h6>Key Features</h6>
+                            <ul>
+                                <li>Responsive Design</li>
+                                <li>SEO Optimized</li>
+                                <li>Contact Forms</li>
+                                <li>News Section</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="#" class="btn btn-primary">View Live Site</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="projectModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Educational Portal - EduTech Institute</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="project-image">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h6>Project Details</h6>
+                            <p>An online learning platform for EduTech Institute with course management, student enrollment, and progress tracking.</p>
+                            <h6>Technologies Used</h6>
+                            <ul>
+                                <li>React.js</li>
+                                <li>Node.js & Express</li>
+                                <li>MongoDB</li>
+                                <li>JWT Authentication</li>
+                            </ul>
+                            <h6>Key Features</h6>
+                            <ul>
+                                <li>Course Management</li>
+                                <li>Student Dashboard</li>
+                                <li>Video Streaming</li>
+                                <li>Progress Tracking</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="#" class="btn btn-primary">View Live Site</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add more modals for other projects... -->
+
+    <!-- Statistics Section -->
+    <section class="portfolio-stats py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Our Achievements</h2>
+                    <p class="section-subtitle">Numbers that speak for themselves</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-project-diagram"></i>
+                        </div>
+                        <h3 class="counter" data-target="500">0</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="counter" data-target="200">0</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3 class="counter" data-target="50">0</h3>
+                        <p>Awards Won</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="counter" data-target="10">0</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="cta-title">Ready to Start Your Project?</h2>
+                    <p class="cta-subtitle">Let's create something amazing together</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-lg me-3">Get Started</a>
+                        <a href="services.html" class="btn btn-outline-light btn-lg">Our Services</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="footer-brand">
+                        <img src="image/logo_page-0003.jpg" alt="SmartFusion Logo" class="footer-logo">
+                        <p class="footer-description">Leading Web Designing Company in Chennai, providing comprehensive IT solutions for businesses of all sizes.</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Web Design</a></li>
+                        <li><a href="services.html">Web Development</a></li>
+                        <li><a href="services.html">BPO Services</a></li>
+                        <li><a href="training.html">Training</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="footer-title">Contact Info</h5>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Phase 7th floor, Spencer Plaza Mall, 714a, Anna Salai, Chennai, Tamil Nadu 600002, India</p>
+                        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                        <p><i class="fas fa-envelope"></i> info@smartfusion.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="footer-copyright">&copy; 2024 SmartFusion. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-policies">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <!-- Portfolio JS -->
+    <script src="assets/js/portfolio.js"></script>
+</body>
+</html>
